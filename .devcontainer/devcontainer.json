@@ -17,7 +17,7 @@
             "ocaml-version-overrides": "dune#3.24.2@5.4.*"
         },
         "./features/npm": {
-            "playwright": "1.63.0"
+            "playwright": "1.65.1"
         }
     },
     "customizations": {
