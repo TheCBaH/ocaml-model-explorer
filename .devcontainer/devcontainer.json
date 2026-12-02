@@ -13,6 +13,7 @@
             "upgradePackages": "false"
         },
         "ghcr.io/thecbah/ocaml-features/ocaml:1": {
+            "pin-packages": "namespace-check git+https://github.com/TheCBaH/ocaml-namespace-check.git#c96e95cfada22e6c83c3d2ee8e02597b38eb88f4",
             "packages": "bytesrw jsont ppx_expect utop ppx_expect",
             "ocaml-version-overrides": "dune#3.24.2@5.4.*"
         },
