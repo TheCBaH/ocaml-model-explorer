@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/TheCBaH/ocaml-model-explorer#readme",
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12"
   }
 }
